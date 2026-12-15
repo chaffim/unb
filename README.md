@@ -8,7 +8,7 @@
 
 ## [ Prof. Dr. Marcus Chaffim ](<https://github.com/chaffim/unb>)
 
->[Github](https://github.com/chaffim/unb) | [Lattes](http://lattes.cnpq.br/1524924375222848) | [SIGAA](https://sigaa.unb.br/sigaa/public/docente/portal.jsf?siape=1901903) | [Google Acadêmico](https://scholar.google.com.br/citations?user=Dp-Z0gcAAAAJ&hl=pt-BR)  
+>[GitHub](https://github.com/chaffim/unb) | [Lattes](http://lattes.cnpq.br/1524924375222848) | [SIGAA](https://sigaa.unb.br/sigaa/public/docente/portal.jsf?siape=1901903) | [Google Acadêmico](https://scholar.google.com.br/citations?user=Dp-Z0gcAAAAJ&hl=pt-BR)  
 >
 >> LinkedIn -- [Marcus Chaffim](https://www.linkedin.com/in/chaffim/?locale=en-US)  
 >> ORCID -- <https://orcid.org/0000-0001-5876-9910>  
