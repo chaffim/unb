@@ -2,21 +2,17 @@
 ![UnB | FCTE | Engenharia Eletrônica](https://github.com/chaffim/unb/blob/main/logotipos/logoEngenhariaEletronicaFCTE100px.png?raw=true)
 
 ---
-
-###  [UnB](https://www.unb.br/) | [FCTE](https://fcte.unb.br/) | [Engenharia Eletrônica](https://eletronica.unb.br/) 
-
----
-
 ## [ Prof. Dr. Marcus Chaffim ](<https://github.com/chaffim/unb>)
 
->[GitHub Wiki](https://github.com/chaffim/unb/wiki) | [Lattes](http://lattes.cnpq.br/1524924375222848) | [SIGAA](https://sigaa.unb.br/sigaa/public/docente/portal.jsf?siape=1901903) | [Google Acadêmico](https://scholar.google.com.br/citations?user=Dp-Z0gcAAAAJ&hl=pt-BR)  
->
->> LinkedIn -- [Marcus Chaffim](https://www.linkedin.com/in/chaffim/?locale=en-US)  
+>[GitHub Wiki](https://github.com/chaffim/unb/wiki) | [Lattes](http://lattes.cnpq.br/1524924375222848) | [SIGAA](https://sigaa.unb.br/sigaa/public/docente/portal.jsf?siape=1901903) | [LinkedIn](https://www.linkedin.com/in/chaffim/?locale=en-US)  | [Google Acadêmico](https://scholar.google.com.br/citations?user=Dp-Z0gcAAAAJ&hl=pt-BR)  
+>>  
 >> ORCID -- <https://orcid.org/0000-0001-5876-9910>  
 >> Linktree -- [Marcus Chaffim (demais links)](https://linktr.ee/chaffim)
 
 ---
 
+### [UnB](https://www.unb.br/) | [FCTE](https://fcte.unb.br/) | [Engenharia Eletrônica](https://eletronica.unb.br/) 
+---
 
 ### Disciplinas ministradas na UnB | FCTE
  (alguns repositórios em elaboração/reformulação):
